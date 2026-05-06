@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "note Read Manager",
+  "version": "0.1.0",
+  "description": "Manage read and like state for selected note creators locally.",
+  "permissions": ["storage", "tabs"],
+  "host_permissions": ["https://note.com/*"],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://note.com/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "note Read Manager",
+    "default_popup": "popup.html"
+  },
+  "options_page": "options.html"
+}

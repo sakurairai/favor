@@ -1,0 +1,287 @@
+.note-rm-autoload-panel {
+  /* 親が flex / grid でも独立行を確保 */
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  flex: 0 0 auto;
+  align-self: stretch;
+  grid-column: 1 / -1;
+
+  margin: 12px 0;
+  padding: 14px 16px;
+  border: 1px solid #d8dee4;
+  border-radius: 10px;
+  background: #fff;
+  color: #111;
+  font-size: 13px;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+
+  /* 中身は grid レイアウト */
+  display: grid;
+  gap: 10px;
+}
+
+.note-rm-autoload-panel .note-rm-panel-title {
+  font-weight: 700;
+  font-size: 13px;
+  color: #1f2937;
+}
+
+.note-rm-autoload-panel .note-rm-panel-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.note-rm-autoload-panel label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 12px;
+  color: #4b5563;
+}
+
+.note-rm-autoload-panel label.note-rm-checkbox {
+  flex-direction: row;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: #1f2937;
+}
+
+.note-rm-autoload-panel input[type="number"] {
+  font: inherit;
+  padding: 6px 8px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background: #fff;
+  color: #111;
+}
+
+.note-rm-autoload-panel input[type="checkbox"] {
+  width: 14px;
+  height: 14px;
+}
+
+.note-rm-autoload-panel .note-rm-panel-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.note-rm-autoload-panel .note-rm-autoload-status {
+  font-size: 12px;
+  color: #4b5563;
+}
+
+.note-rm-button-primary {
+  font: inherit;
+  padding: 6px 14px;
+  border-radius: 6px;
+  border: 1px solid #2563eb;
+  background: #2563eb;
+  color: #fff;
+  cursor: pointer;
+}
+
+.note-rm-button-primary:hover {
+  background: #1d4ed8;
+}
+
+.note-rm-button-secondary {
+  font: inherit;
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  background: #fff;
+  color: #111;
+  cursor: pointer;
+}
+
+.note-rm-button-secondary:hover {
+  background: #f3f4f6;
+}
+
+.note-rm-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483647;
+  background: #f8fafc;
+  color: #111;
+  overflow: auto;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+.note-rm-overlay-inner {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px 24px 80px;
+}
+
+.note-rm-overlay-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.note-rm-overlay-title {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.note-rm-overlay-subtitle {
+  font-size: 13px;
+  color: #6b7280;
+  margin-top: 2px;
+}
+
+.note-rm-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.note-rm-toolbar select,
+.note-rm-toolbar input {
+  font: inherit;
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  background: #fff;
+}
+
+.note-rm-stats {
+  font-size: 12px;
+  color: #4b5563;
+  margin-bottom: 12px;
+}
+
+.note-rm-list {
+  display: grid;
+  gap: 4px;
+  background: #fff;
+  border-radius: 10px;
+  padding: 8px 16px;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+}
+
+.note-rm-empty {
+  padding: 24px;
+  text-align: center;
+  color: #6b7280;
+}
+
+.note-rm-article-card {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 14px;
+  padding: 14px 0;
+  border-bottom: 1px solid #eef2f7;
+}
+
+.note-rm-article-card:last-child {
+  border-bottom: none;
+}
+
+.note-rm-cover {
+  width: 140px;
+  aspect-ratio: 1280 / 670;
+  background: #e5e7eb;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.note-rm-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.note-rm-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.note-rm-card-title {
+  font-weight: 700;
+  line-height: 1.4;
+  color: #111;
+  text-decoration: none;
+  word-break: break-word;
+}
+
+.note-rm-card-title:hover {
+  text-decoration: underline;
+}
+
+.note-rm-card-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  color: #6b7280;
+  font-size: 12px;
+  align-items: center;
+}
+
+.note-rm-tag {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  background: #f1f5f9;
+  color: #334155;
+  border: 1px solid #e2e8f0;
+}
+
+.note-rm-tag-read {
+  background: #ecfdf5;
+  color: #047857;
+  border-color: #a7f3d0;
+}
+
+.note-rm-tag-opened {
+  background: #fff7ed;
+  color: #b45309;
+  border-color: #fde68a;
+}
+
+.note-rm-tag-unread {
+  background: #f1f5f9;
+  color: #475569;
+  border-color: #e2e8f0;
+}
+
+.note-rm-tag-liked {
+  background: #fef2f2;
+  color: #b91c1c;
+  border-color: #fecaca;
+}
+
+.note-rm-tag-notliked {
+  background: #f1f5f9;
+  color: #475569;
+  border-color: #e2e8f0;
+}
+
+.note-rm-tag-unknown {
+  background: #f8fafc;
+  color: #64748b;
+  border-color: #e2e8f0;
+}
+
+.note-rm-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 4px;
+}
